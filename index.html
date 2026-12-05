@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipe Book</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Recipe Book</h1>
+  <p class="subtitle">12 recipes from Chinese and Western kitchens</p>
+</header>
+
+<section class="filters">
+  <input type="search" id="searchInput" placeholder="Search recipes or ingredients...">
+  <select id="categoryFilter">
+    <option value="all">All cuisines</option>
+    <option value="Chinese">Chinese</option>
+    <option value="Western">Western</option>
+  </select>
+  <select id="difficultyFilter">
+    <option value="all">Any difficulty</option>
+    <option value="Easy">Easy</option>
+    <option value="Medium">Medium</option>
+    <option value="Hard">Hard</option>
+  </select>
+  <select id="timeFilter">
+    <option value="all">Any time</option>
+    <option value="under30">Under 30 min</option>
+    <option value="30to60">30–60 min</option>
+    <option value="over60">Over 60 min</option>
+  </select>
+  <button id="favoritesBtn" class="btn-toggle" type="button">Show favorites only</button>
+</section>
+
+<p id="resultCount" class="result-count"></p>
+
+<main id="recipeGrid" class="grid"></main>
+
+<div id="recipeModal" class="modal hidden">
+  <div class="modal-content">
+    <button id="closeModalBtn" class="close-btn" type="button">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
